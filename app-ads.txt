@@ -1,0 +1,2 @@
+# Add your authorized seller line(s) from Yandex Advertising Network here once your app is approved.
+# Format example: yandex.com, <your-publisher-id>, DIRECT
